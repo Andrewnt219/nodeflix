@@ -5,6 +5,9 @@
   "repository": "https://github.com/Andrewnt219/Nodeflix.git",
   "author": "Tuan Phong Nguyen <phongnguyentuan20@gmail.com>",
   "license": "MIT",
+  "engines": {
+    "node": "22.x"
+  },
   "dependencies": {
     "@hapi/joi": "17.1.0",
     "@sendgrid/mail": "8.1.6",
